@@ -6,10 +6,10 @@
 Summary:	GNOME web browser based on the webkit rendering engine
 Name:		epiphany
 Version:	51.3
-Release:	1
+Release:	2
 License:	GPLv2+ and GFDL
 Group:		Networking/WWW
-Url:		https://www.gnome.org/projects/epiphany/
+Url:		https://wiki.gnome.org/Apps/Web
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/epiphany/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:  appstream
